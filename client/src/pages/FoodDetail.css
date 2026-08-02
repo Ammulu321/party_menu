@@ -1,0 +1,153 @@
+/* Food Detail Styling */
+.food-detail-page {
+  min-height: 100vh;
+  background-color: var(--primary-bg);
+  padding: 40px 20px;
+}
+
+.detail-nav {
+  max-width: 1000px;
+  margin: 0 auto 20px;
+}
+
+.back-btn {
+  background: none;
+  border: none;
+  color: var(--text-muted);
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.2s;
+}
+
+.back-btn:hover {
+  color: var(--emerald-main);
+}
+
+.detail-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.detail-image-sec {
+  flex: 1;
+  min-width: 400px;
+}
+
+.detail-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.detail-content {
+  flex: 1;
+  padding: 40px;
+}
+
+.detail-header {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.category-badge {
+  background-color: var(--emerald-light);
+  color: var(--emerald-dark);
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.detail-content h1 {
+  font-size: 2.5rem;
+  color: var(--emerald-dark);
+  margin: 0 0 10px 0;
+}
+
+.price {
+  font-size: 1.5rem;
+  color: var(--emerald-main);
+  font-weight: 700;
+  margin: 0 0 10px 0;
+}
+
+.servings {
+  color: var(--text-muted);
+  margin-bottom: 30px;
+}
+
+.description-box h3, .ingredients-box h3 {
+  color: var(--emerald-dark);
+  border-bottom: 2px solid var(--emerald-light);
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+.description-box p {
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.ingredients-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 30px 0;
+}
+
+.ingredients-list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px dashed var(--border-color);
+}
+
+.ing-name {
+  font-weight: 500;
+}
+
+.ing-qty {
+  color: var(--text-muted);
+}
+
+.large-btn {
+  width: 100%;
+  padding: 15px;
+  font-size: 1.1rem;
+}
+
+/* Toast Notification */
+.toast-notification {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: var(--emerald-dark);
+  color: white;
+  padding: 15px 25px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  animation: slideIn 0.3s ease-out;
+  z-index: 1000;
+}
+
+@keyframes slideIn {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@media (max-width: 768px) {
+  .detail-container {
+    flex-direction: column;
+  }
+  .detail-image-sec {
+    min-width: 100%;
+    height: 300px;
+  }
+}

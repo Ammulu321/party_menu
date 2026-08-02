@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: party-menu-app
+    runtime: node
+    buildCommand: npm run build-all
+    startCommand: npm run server
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DB_PATH
+        value: /var/data/database.sqlite
+    disk:
+      name: sqlite-data
+      mountPath: /var/data
+      sizeGB: 1
